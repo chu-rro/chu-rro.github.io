@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -45,6 +46,8 @@ h2{font-size:clamp(28px,3vw,40px);margin:0;font-weight:1000;letter-spacing:-1px}
 .thumb{height:150px;display:grid;place-items:center;position:relative;overflow:hidden;font-size:72px;background:linear-gradient(135deg,#65c8ff,#167bd0)}
 .thumb:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 25% 20%,#ffffff77,transparent 42%)}
 .thumb span{position:relative;filter:drop-shadow(0 4px 2px #0005)}
+.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.thumb.has-image:before{z-index:1;pointer-events:none}
 .card-title{background:var(--brown);color:white;text-align:center;font-weight:1000;font-size:17px;min-height:46px;padding:9px 6px}
 .fav{position:absolute;right:8px;top:8px;width:38px;height:38px;border:0;border-radius:50%;background:#fff;color:var(--brown);font-size:25px;z-index:2;cursor:pointer;box-shadow:0 2px 6px #0004}
 .fav.saved{color:#e89b00}
@@ -154,7 +157,7 @@ const unblocked=[
 ];
 let favorites=JSON.parse(localStorage.getItem("cb-favs")||"[]"),current="home";
 function save(){localStorage.setItem("cb-favs",JSON.stringify(favorites))}
-function makeCard(item){let key=item.title,saved=favorites.includes(key);return `<article class="card" onclick="openGame('${encodeURIComponent(item.link)}')"><button class="fav ${saved?'saved':''}" onclick="event.stopPropagation();toggleFav('${key.replace(/'/g,"\\'")}')">${saved?'★':'☆'}</button><div class="thumb" style="background:${item.color}"><span>${item.emoji}</span></div><div class="card-title">${item.title}</div></article>`}
+function makeCard(item){let key=item.title,saved=favorites.includes(key);let thumbnail=item.image?`<img src="${item.image}" alt="${item.title}" loading="lazy" onerror="this.style.display='none';this.parentElement.insertAdjacentHTML('beforeend','<span>Image unavailable</span>')">`:`<span>${item.emoji||"🎮"}</span>`;return `<article class="card" onclick="openGame('${encodeURIComponent(item.link)}')"><button class="fav ${saved?'saved':''}" onclick="event.stopPropagation();toggleFav('${key.replace(/'/g,"\\'")}')">${saved?'★':'☆'}</button><div class="thumb ${item.image?'has-image':''}" style="background:${item.color}">${thumbnail}</div><div class="card-title">${item.title}</div></article>`}
 function openGame(url){url=decodeURIComponent(url);if(url.startsWith("YOUR-")){alert("Add this game's URL in the games list in index.html.");return}window.open(url,"_blank","noopener")}
 function toggleFav(k){favorites=favorites.includes(k)?favorites.filter(x=>x!==k):[...favorites,k];save();render()}
 function showFavorites(){showSection("favorites")}
