@@ -1,14 +1,11 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>churro Unblocked Games</title>
 <style>
 :root{--brown:#48200e;--brown2:#663014;--cream:#fff7df;--gold:#ffd044;--orange:#ffae22;--line:#f1d69a}
-*{box-sizing:border-box}
-body{margin:0;background:var(--cream);color:var(--brown);font-family:Arial,Helvetica,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--brown);font-family:Arial,Helvetica,sans-serif}
 .hero{height:300px;position:relative;overflow:hidden;background:repeating-conic-gradient(from 0deg at 50% 58%,#ffe9a9 0deg 12deg,#fff3cd 12deg 24deg);border-bottom:8px solid var(--brown)}
 .hero:before,.hero:after{content:"";position:absolute;width:210px;height:210px;border-radius:50%;background:#ffcf54;filter:blur(1px);opacity:.28;top:-120px}
 .hero:before{left:5%}.hero:after{right:5%}
@@ -46,8 +43,6 @@ h2{font-size:clamp(28px,3vw,40px);margin:0;font-weight:1000;letter-spacing:-1px}
 .thumb{height:150px;display:grid;place-items:center;position:relative;overflow:hidden;font-size:72px;background:linear-gradient(135deg,#65c8ff,#167bd0)}
 .thumb:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 25% 20%,#ffffff77,transparent 42%)}
 .thumb span{position:relative;filter:drop-shadow(0 4px 2px #0005)}
-.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-.thumb.has-image:before{z-index:1;pointer-events:none}
 .card-title{background:var(--brown);color:white;text-align:center;font-weight:1000;font-size:17px;min-height:46px;padding:9px 6px}
 .fav{position:absolute;right:8px;top:8px;width:38px;height:38px;border:0;border-radius:50%;background:#fff;color:var(--brown);font-size:25px;z-index:2;cursor:pointer;box-shadow:0 2px 6px #0004}
 .fav.saved{color:#e89b00}
@@ -56,6 +51,18 @@ h2{font-size:clamp(28px,3vw,40px);margin:0;font-weight:1000;letter-spacing:-1px}
 footer{background:var(--brown);color:#ffefc6;text-align:center;padding:28px;font-weight:850}
 @media(max-width:950px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.hero-copy{transform:translate(-35%,-50%);width:70%}.mascot{height:250px;width:175px}}
 @media(max-width:650px){.hero{height:225px}.mascot{height:180px;width:125px;left:-10px}.hero-copy{left:33%;width:65%;transform:translateY(-50%)}h1{font-size:clamp(34px,9vw,55px);letter-spacing:-2px}.hero-copy p{font-size:clamp(19px,5vw,30px)}.mini{width:42px;height:70px}.top-actions{top:8px;right:8px}.pill{font-size:11px;padding:8px 10px}nav{gap:4px;padding:8px;justify-content:center}nav button{font-size:13px;padding:0 12px;height:40px}.search{order:2;flex-basis:100%;height:42px}main{padding:0 12px;margin-top:20px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.thumb{height:115px;font-size:58px}.card-title{font-size:14px}.fun{font-size:15px}.fun img{width:38px;height:38px}}
+
+
+.reaction-row{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
+.reaction{border:2px solid var(--line);border-radius:14px;background:#fff7df;padding:7px;cursor:pointer;display:flex;align-items:center;justify-content:center;min-width:76px;min-height:76px}
+.reaction img{width:58px;height:58px;object-fit:contain}
+.reaction:hover{background:#ffe9aa;transform:translateY(-2px)}
+.selfchat-msg{display:flex;align-items:flex-start;gap:10px}
+.selfchat-msg img{width:54px;height:54px;object-fit:contain;flex:0 0 auto}
+.selfchat-compose{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start}
+.selfchat-compose .field{flex:1;min-width:220px}
+
+/* chu-rro community panels */
 .panel{display:none;max-width:920px;margin:28px auto;padding:24px;background:#fffdf5;border:3px solid var(--line);border-radius:22px;box-shadow:0 8px 0 #e8c47d}
 .panel.active{display:block}.panel h2{margin-top:0}.field{display:block;width:100%;max-width:520px;padding:12px 14px;margin:8px 0 16px;border:2px solid var(--line);border-radius:12px;font:inherit;color:var(--brown);background:white}
 .panel-btn{border:0;border-radius:12px;padding:11px 16px;background:var(--brown);color:white;font-weight:800;cursor:pointer;margin:4px}
@@ -63,81 +70,66 @@ footer{background:var(--brown);color:#ffefc6;text-align:center;padding:28px;font
 .chat-msg{padding:9px 11px;margin:8px 0;background:white;border-radius:12px;overflow-wrap:anywhere}.chat-msg b{color:#9a4d13}.chat-time{font-size:11px;color:#987b5e;margin-left:8px}
 .profile-line{display:flex;align-items:center;gap:12px}.avatar{width:46px;height:46px;border-radius:50%;object-fit:cover;background:#f5d28a}
 @media(max-width:700px){.top-actions{flex-wrap:wrap;max-width:70%;justify-content:flex-end}.panel{margin:18px 8px;padding:16px}.chat-log{height:280px}}
-</style>
-</head>
+</style></head>
 <body>
 <header class="hero">
-<img class="mascot" src="churro_bear_transparent.png" alt="Churro Bear">
-<img class="mini m1" src="churro_bear_transparent.png" alt="">
-<img class="mini m2" src="churro_bear_transparent.png" alt="">
-<img class="mini m3" src="churro_bear_transparent.png" alt="">
-<img class="mini extra e1" src="churro_bear_transparent.png" alt="">
-<img class="mini extra e2" src="churro_bear_transparent.png" alt="">
-<img class="mini extra e3" src="churro_bear_transparent.png" alt="">
-<img class="mini extra e4" src="churro_bear_transparent.png" alt="">
-<img class="mini extra e5" src="churro_bear_transparent.png" alt="">
-<img class="mini extra e6" src="churro_bear_transparent.png" alt="">
-<img class="mini extra e7" src="churro_bear_transparent.png" alt="">
-<img class="mini extra e8" src="churro_bear_transparent.png" alt="">
-<img class="mini extra e9" src="churro_bear_transparent.png" alt="">
-<img class="mini extra e10" src="churro_bear_transparent.png" alt="">
-<img class="mini extra e11" src="churro_bear_transparent.png" alt="">
-<img class="mini extra e12" src="churro_bear_transparent.png" alt="">
-<img class="mini extra e13" src="churro_bear_transparent.png" alt="">
-<img class="mini extra e14" src="churro_bear_transparent.png" alt="">
-<img class="mini extra e15" src="churro_bear_transparent.png" alt="">
-<img class="mini extra e16" src="churro_bear_transparent.png" alt="">
-<img class="mini extra e17" src="churro_bear_transparent.png" alt="">
-<img class="mini extra e18" src="churro_bear_transparent.png" alt="">
-<div class="hero-copy"><h1>chu-rro</h1><p>Unblocked Games :)</p></div>
-<div class="top-actions">
-<button class="pill" onclick="showFavorites()">⭐ Favorites</button>
-<button class="pill" onclick="showPanel('settings')">⚙ Settings</button>
-<button class="pill" onclick="showPanel('profile')">👤 Profile</button>
-<button class="pill" onclick="showPanel('chat')">Made by Churrito._.fr</button>
-</div>
+<img class="mascot" src="Tung1.webp" alt="Churro Bear">
+<img class="mini m1" src="images (10).png" alt="">
+<img class="mini m2" src="Untitled design (1).png" alt="">
+<img class="mini m3" src="churro_bear_transparent.webp" alt="">
+<img class="mini extra e1" src="Tung1.webp" alt=""><img class="mini extra e2" src="images (10).png" alt=""><img class="mini extra e3" src="Untitled design (1).png" alt=""><img class="mini extra e4" src="churro_bear_transparent.webp" alt=""><img class="mini extra e5" src="Tung1.webp" alt=""><img class="mini extra e6" src="images (10).png" alt=""><img class="mini extra e7" src="Untitled design (1).png" alt=""><img class="mini extra e8" src="churro_bear_transparent.webp" alt=""><img class="mini extra e9" src="Tung1.webp" alt=""><img class="mini extra e10" src="images (10).png" alt=""><img class="mini extra e11" src="Untitled design (1).png" alt=""><img class="mini extra e12" src="churro_bear_transparent.webp" alt=""><img class="mini extra e13" src="Tung1.webp" alt=""><img class="mini extra e14" src="images (10).png" alt=""><img class="mini extra e15" src="Untitled design (1).png" alt=""><img class="mini extra e16" src="churro_bear_transparent.webp" alt=""><img class="mini extra e17" src="Tung1.webp" alt=""><img class="mini extra e18" src="images (10).png" alt=""><div class="hero-copy"><h1>chu-rro</h1><p>Unblocked Games :)</p></div>
+<div class="top-actions"><button class="pill" onclick="showFavorites()">⭐ Favorites</button><button class="pill" onclick="showPanel('settings')">⚙ Settings</button><button class="pill" onclick="showPanel('profile')">👤 Profile</button><button class="pill" onclick="showPanel('selfchat')">💬 Self-Chat</button></div>
 </header>
 <nav>
 <button id="homeTab" class="active" onclick="showSection('home')">⌂ Home</button>
 <button id="gamesTab" onclick="showSection('games')">🎮 Games</button>
-<button id="unblockedTab" onclick="showSection('unblocked')">◎ Unblocked Sites</button>
-<input id="search" class="search" placeholder="🔎 Search games..." oninput="render()">
+<button id="unblockedTab" onclick="showSection('unblocked')">◎ Unblocked Games</button>
+<input id="search" class="search" placeholder="🔎  Search games..." oninput="render()">
 </nav>
 <main>
 <section id="homeSection">
-<div class="section-head"><h2>🎮 Games</h2><div class="fun"><img src="churro_bear_transparent.png" alt="">Play. Enjoy. Have Fun! :)　💥</div></div>
-<div class="grid" id="homeGrid"></div>
-</section>
-<section id="gamesSection" class="hidden"><div class="section-head"><div><h2>🎮 Games</h2><p class="subtitle">follow churrito._.fr on ttk for more!!</p></div></div><div class="grid" id="gamesGrid"></div></section>
-<section id="unblockedSection" class="hidden"><div class="section-head"><div><h2>🌐 sites</h2><p class="subtitle">ubg sites.</p></div></div><div class="grid" id="unblockedGrid"></div></section>
-<section id="favoritesSection" class="hidden"><div class="section-head"><h2>⭐ Favorites</h2></div><div class="grid" id="favoritesGrid"></div><div class="empty" id="emptyFav">No favorites yet! Tap ☆ on a game card to save it.</div></section>
+<div class="section-head"><h2>🎮 Games</h2><div class="fun"><img src="Untitled design (1).png" alt="">Play. Enjoy. Have Fun! :)　</div></div>
+<div class="grid" id="homeGrid"></div></section>
+<section id="gamesSection" class="hidden"><div class="section-head"><div><h2>🎮 Games</h2><p class="subtitle">Choose a game to play!</p></div></div><div class="grid" id="gamesGrid"></div></section>
+<section id="unblockedSection" class="hidden"><div class="section-head"><div><h2>🌐 Unblocked Sites</h2><p class="subtitle">More Sites.</p></div></div><div class="grid" id="unblockedGrid"></div></section>
+<section id="favoritesSection" class="hidden"><div class="section-head"><div><h2>⭐ Favorites</h2><p class="subtitle">Your saved games.</p></div></div><div class="grid" id="favoritesGrid"></div><div class="empty" id="emptyFav">No favorites yet! Tap ☆ on a game card to save it.</div></section>
+
 <section id="profilePanel" class="panel">
 <h2>👤 Your Profile</h2>
 <div class="profile-line"><img id="profileAvatarPreview" class="avatar" alt="Profile picture" src=""><div><strong id="profileNameDisplay">Guest</strong><div class="note">Your chu-rro username</div></div></div>
 <label for="usernameInput">Username</label><input id="usernameInput" class="field" maxlength="20" placeholder="Choose a nickname">
-<label for="avatarInput">Profile picture URL (optional)</label><input id="avatarInput" class="field" placeholder="https://example.com/avatar.png">
+<label for="avatarInput">Profile picture URL (required)</label><input id="avatarInput" class="field" placeholder="https://example.com/avatar.png">
 <button class="panel-btn" onclick="saveProfile()">Save profile</button>
-<p id="profileStatus" class="note">Choose a nickname!</p>
+<p id="profileStatus" class="note">Choose a nickname to appear in the community chat.</p>
 </section>
 <section id="settingsPanel" class="panel">
 <h2>⚙ Settings</h2>
 <label><input type="checkbox" id="privateProfile"> Keep my profile private in future member listings</label>
-<p class="note">made by churrito please mind on sharing this site to friends! :): . Don't post your real name, school, location, phone number, passwords, or other personal information.</p>
+<p class="note">The community chat is a public room: other members can see your nickname and messages. Don't post your real name, school, location, phone number, passwords, or other personal information.</p>
 <button class="panel-btn" onclick="saveSettings()">Save settings</button>
 <p id="settingsStatus" class="note"></p>
 </section>
-<section id="chatPanel" class="panel">
-<h2>do u like churro bear?!</h2>
-<p class="note">Public chat room. Be respectful, don't share personal information, and tell a trusted adult if someone makes you uncomfortable.</p>
-<div id="chatIdentity" class="note">Connecting...</div>
-<div id="chatLog" class="chat-log" aria-live="polite">Loading messages...</div>
-<textarea id="chatInput" class="field" maxlength="500" rows="3" placeholder="Write a message (max 500 characters)..."></textarea>
-<button class="panel-btn" onclick="sendChatMessage()">Send message</button>
-<p id="chatStatus" class="note">You need to save a username in Profile before chatting.</p>
+<section id="selfchatPanel" class="panel">
+<h2>💬 Self Chat</h2>
+<p class="note">A private little space for notes and messages to yourself. Your messages stay in this browser on this device.</p>
+<div class="reaction-row" aria-label="Churro Bear mini-reactions">
+  <button class="reaction" type="button" onclick="sendReaction('Tung1.webp','Standing Churro Bear')" title="Standing Churro Bear"><img src="Tung1.webp" alt="Standing Churro Bear"></button>
+  <button class="reaction" type="button" onclick="sendReaction('images (10).png','Lightning Churro Bear')" title="Lightning Churro Bear"><img src="images (10).png" alt="Lightning Churro Bear"></button>
+  <button class="reaction" type="button" onclick="sendReaction('Untitled design (1).png','Waving Churro Bear')" title="Waving Churro Bear"><img src="Untitled design (1).png" alt="Waving Churro Bear"></button>
+  <button class="reaction" type="button" onclick="sendReaction('churro_bear_transparent.webp','Happy Churro Bear')" title="Happy Churro Bear"><img src="churro_bear_transparent.webp" alt="Happy Churro Bear"></button>
+</div>
+<div id="selfChatLog" class="chat-log" aria-live="polite"></div>
+<div class="selfchat-compose">
+  <textarea id="selfChatInput" class="field" maxlength="2000" rows="3" placeholder="Write a message or note to yourself..."></textarea>
+  <button class="panel-btn" type="button" onclick="sendSelfMessage()">Send</button>
+</div>
+<button class="panel-btn" type="button" onclick="clearSelfChat()">Clear Chat</button>
+<p id="selfChatStatus" class="note">Only saved in this browser on this device.</p>
 </section>
 </main>
-<footer>Made By churrito (chu-rro) · ENJOY!</footer>
+<footer>chu-rro · churrito._.fr</footer>
 <script>
+// Change the links below to your game URLs. Replace YOUR-GAME-LINK with each game's address.
 const games=[
 {title:"Cookie Clicker",image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvKnvNJT4eT09DesAXpA4Vdxssn5fRulsbU3BkFYo6KA&s",link:"https://chu-rro.github.io/churro1.html",color:"linear-gradient(135deg,#48b9f6,#0876bf)"},
 {title:"Granny",image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRR1aRIt9OxCR6z5jf7Xx24skSFPZna-cz9xPGxpuTNOQ&s=10",link:"https://chu-rro.github.io/churro2.html",color:"linear-gradient(135deg,#6a6655,#24231e)"},
@@ -151,32 +143,95 @@ const games=[
 {title:"BloodMoney",image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEeDfvlm6ztAViYochOoyYqog3QEKzEww2Q8Jr0ev3GA&s=10",link:"https://chu-rro.github.io/churro10.html",color:"linear-gradient(135deg,#8bd34b,#388d34)"}
 ];
 const unblocked=[
-{title:"Frogie's Arcade",image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtFq8ginn3o1TKU4CbQP4hbHuJJDlAVxSjBp-imQwGQPQ9U92-EByHFH0&s=10",link:"https://full.boxathome.net",color:"linear-gradient(135deg,#ffcf57,#f28d24)"},
-{title:"Bunnies Lat",image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0zSmgMHYy8mB_GaFCNnskfbSwENlluvHoSdxP43bnLQ&s",link:"https://bunnies.lat/",color:"linear-gradient(135deg,#5bc9ee,#3264c8)"},
-{title:"Velara",image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_smmyoihzKkz4dDW6bWyTG7mBFVLoR5fUicOWbd9ReA&s=10",link:"https://velara.cc/",color:"linear-gradient(135deg,#a86bfa,#4d2a9b)"}
+{title:"ChurroCord",image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ4_8NCCaAp18ge8ocW51OPCVKNH27GCr1vbYCdjqLAA&s",link:"https://churrocord.lovable.app/",color:"linear-gradient(135deg,#ffcf57,#f28d24)"},
+{title:"Bunnies",image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtdSt4rrzMkSbg_uqT3FDmlHmSnihEi-CoUBtmujy3Kg&s=10",link:"https://bunnies.lat/",color:"linear-gradient(135deg,#5bc9ee,#3264c8)"},
+{title:"velara",image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_smmyoihzKkz4dDW6bWyTG7mBFVLoR5fUicOWbd9ReA&s=10",link:"https://velara.cc/",color:"linear-gradient(135deg,#a86bfa,#4d2a9b)"}
 ];
 let favorites=JSON.parse(localStorage.getItem("cb-favs")||"[]"),current="home";
 function save(){localStorage.setItem("cb-favs",JSON.stringify(favorites))}
-function makeCard(item){let key=item.title,saved=favorites.includes(key);let thumbnail=item.image?`<img src="${item.image}" alt="${item.title}" loading="lazy" onerror="this.style.display='none';this.parentElement.insertAdjacentHTML('beforeend','<span>Image unavailable</span>')">`:`<span>${item.emoji||"🎮"}</span>`;return `<article class="card" onclick="openGame('${encodeURIComponent(item.link)}')"><button class="fav ${saved?'saved':''}" onclick="event.stopPropagation();toggleFav('${key.replace(/'/g,"\\'")}')">${saved?'★':'☆'}</button><div class="thumb ${item.image?'has-image':''}" style="background:${item.color}">${thumbnail}</div><div class="card-title">${item.title}</div></article>`}
+function makeCard(item){let key=item.title,saved=favorites.includes(key);return `<article class="card" onclick="openGame('${encodeURIComponent(item.link)}')"><button class="fav ${saved?'saved':''}" onclick="event.stopPropagation();toggleFav('${key.replace(/'/g,"\\'")}')">${saved?'★':'☆'}</button><div class="thumb" style="background:${item.color}"><span>${item.emoji}</span></div><div class="card-title">${item.title}</div></article>`}
 function openGame(url){url=decodeURIComponent(url);if(url.startsWith("YOUR-")){alert("Add this game's URL in the games list in index.html.");return}window.open(url,"_blank","noopener")}
 function toggleFav(k){favorites=favorites.includes(k)?favorites.filter(x=>x!==k):[...favorites,k];save();render()}
 function showFavorites(){showSection("favorites")}
 function showSection(s){current=s;["home","games","unblocked","favorites"].forEach(x=>document.getElementById(x+"Section").classList.toggle("hidden",x!==s));["home","games","unblocked"].forEach(x=>document.getElementById(x+"Tab").classList.toggle("active",x===s));render()}
 function render(){let q=document.getElementById("search").value.toLowerCase(),g=games.filter(x=>x.title.toLowerCase().includes(q)),u=unblocked.filter(x=>x.title.toLowerCase().includes(q));document.getElementById("homeGrid").innerHTML=g.slice(0,10).map(makeCard).join("");document.getElementById("gamesGrid").innerHTML=g.map(makeCard).join("");document.getElementById("unblockedGrid").innerHTML=u.map(makeCard).join("");let f=[...games,...unblocked].filter(x=>favorites.includes(x.title)&&x.title.toLowerCase().includes(q));document.getElementById("favoritesGrid").innerHTML=f.map(makeCard).join("");document.getElementById("emptyFav").style.display=f.length?"none":"block"}
 render();
-const SUPABASE_URL="https://rmngafclymmypmmbohle.supabase.co";
-const SUPABASE_KEY="sb_publishable_QVbPO2ta2Bv7C9tSbOfOXg_rRWtwdxL";
-let sb=null,authUser=null,chatTimer=null;
-function showPanel(which){document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));document.getElementById(which+'Panel').classList.add('active');document.getElementById(which+'Panel').scrollIntoView({behavior:'smooth',block:'start'});if(which==='profile')loadProfileFields();if(which==='chat')loadChat()}
-function loadProfileFields(){const name=localStorage.getItem('churro-username')||'';const avatar=localStorage.getItem('churro-avatar')||'';document.getElementById('usernameInput').value=name;document.getElementById('avatarInput').value=avatar;document.getElementById('profileNameDisplay').textContent=name||'Guest';document.getElementById('profileAvatarPreview').src=avatar||''}
-async function saveProfile(){const username=document.getElementById('usernameInput').value.trim();const avatar=document.getElementById('avatarInput').value.trim();const status=document.getElementById('profileStatus');if(!/^[A-Za-z0-9_]{3,20}$/.test(username)){status.textContent='Use 3–20 letters, numbers, or underscores.';return}if(avatar&&!/^https:\/\/.+/i.test(avatar)){status.textContent='Profile picture URL must start with https://';return}localStorage.setItem('churro-username',username);localStorage.setItem('churro-avatar',avatar);loadProfileFields();if(sb&&authUser){const{error}=await sb.from('profiles').upsert({user_id:authUser.id,username,avatar_url:avatar||null},{onConflict:'user_id'});if(error){status.textContent='Saved on this device, but database save failed: '+error.message;return}}status.textContent='Profile saved!'}
-function saveSettings(){localStorage.setItem('churro-private',document.getElementById('privateProfile').checked?'1':'0');document.getElementById('settingsStatus').textContent='Settings saved on this device.'}
-function escapeHTML(v){return String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-async function loadChat(){const log=document.getElementById('chatLog');if(!sb||!authUser){log.textContent='Chat connection is not ready. Refresh the page and try again.';return}const username=localStorage.getItem('churro-username');document.getElementById('chatIdentity').textContent=username?'Chatting as '+username:'Please choose a username in Profile first.';if(!username){log.textContent='Save a username in Profile to join the chat.';return}const{data,error}=await sb.from('messages').select('id,username,content,created_at').order('created_at',{ascending:false}).limit(60);if(error){log.textContent='Could not load chat: '+error.message;return}const wasBottom=log.scrollTop+log.clientHeight>=log.scrollHeight-30;log.innerHTML=(data||[]).reverse().map(m=>`<div class="chat-msg"><b>${escapeHTML(m.username)}</b><span class="chat-time">${new Date(m.created_at).toLocaleString()}</span><div>${escapeHTML(m.content)}</div></div>`).join('')||'No messages yet. Start the conversation!';if(wasBottom)log.scrollTop=log.scrollHeight;document.getElementById('chatStatus').textContent='Messages are visible to everyone in this public room.'}
-async function sendChatMessage(){const input=document.getElementById('chatInput'),status=document.getElementById('chatStatus');const content=input.value.trim(),username=localStorage.getItem('churro-username');if(!username){status.textContent='Choose and save a username in Profile first.';return}if(!content||content.length>500)return;if(!sb||!authUser){status.textContent='Chat is not connected.';return}const{error}=await sb.from('messages').insert({user_id:authUser.id,username,content});if(error){status.textContent='Message not sent: '+error.message;return}input.value='';await loadChat()}
-async function initChuRro(){loadProfileFields();document.getElementById('privateProfile').checked=localStorage.getItem('churro-private')==='1';if(!window.supabase){document.getElementById('chatStatus').textContent='Supabase library did not load.';return}sb=window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY);const{data:sessionData}=await sb.auth.getSession();if(sessionData.session){authUser=sessionData.session.user}else{const{data,error}=await sb.auth.signInAnonymously();if(error){document.getElementById('chatStatus').textContent='Anonymous sign-in is not enabled yet in Supabase: '+error.message;return}authUser=data.user}const name=localStorage.getItem('churro-username');if(name){const{data:existing}=await sb.from('profiles').select('username').eq('user_id',authUser.id).maybeSingle();if(!existing)await sb.from('profiles').insert({user_id:authUser.id,username:name,avatar_url:localStorage.getItem('churro-avatar')||null})}document.getElementById('chatStatus').textContent='Connected. Save a username in Profile to chat.';if(chatTimer)clearInterval(chatTimer);chatTimer=setInterval(()=>{if(document.getElementById('chatPanel').classList.contains('active'))loadChat()},5000)}
-</script>
-<script src="<script src="https://unpkg.com/@supabase/supabase-js@2"></script>"></script>
-<script>initChuRro();</script>
-</body>
-</html>
+
+
+function showPanel(which){
+  document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));
+  const panel=document.getElementById(which+'Panel');
+  if(!panel)return;
+  panel.classList.add('active');
+  panel.scrollIntoView({behavior:'smooth',block:'start'});
+  if(which==='profile') loadProfileFields();
+  if(which==='selfchat') renderSelfChat();
+}
+function loadProfileFields(){
+  const name=localStorage.getItem('churro-username')||'';
+  const avatar=localStorage.getItem('churro-avatar')||'';
+  document.getElementById('usernameInput').value=name;
+  document.getElementById('avatarInput').value=avatar;
+  document.getElementById('profileNameDisplay').textContent=name||'Guest';
+  document.getElementById('profileAvatarPreview').src=avatar||'';
+}
+function saveSettings(){
+  localStorage.setItem('churro-private',document.getElementById('privateProfile').checked?'1':'0');
+  document.getElementById('settingsStatus').textContent='Settings saved on this device.';
+}
+function escapeHTML(v){
+  return String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+function getSelfChat(){
+  try{return JSON.parse(localStorage.getItem('churro-self-chat')||'[]')}catch(e){return []}
+}
+function renderSelfChat(){
+  const log=document.getElementById('selfChatLog');
+  if(!log)return;
+  const messages=getSelfChat();
+  log.innerHTML=messages.map(m=>{
+    const time=new Date(m.time).toLocaleString();
+    if(m.kind==='image'){
+      return `<div class="chat-msg selfchat-msg"><img src="${escapeHTML(m.src)}" alt="${escapeHTML(m.alt||'Churro Bear reaction')}"><div><span class="chat-time">${escapeHTML(time)}</span><div>${escapeHTML(m.alt||'Churro Bear reaction')}</div></div></div>`;
+    }
+    return `<div class="chat-msg"><span class="chat-time">${escapeHTML(time)}</span><div>${escapeHTML(m.text).replace(/\\n/g,'<br>')}</div></div>`;
+  }).join('') || '<div class="note">Your Self-Chat is empty. Write a note or tap a Churro Bear reaction to start! 🍩</div>';
+  log.scrollTop=log.scrollHeight;
+}
+function saveSelfChat(messages){
+  localStorage.setItem('churro-self-chat',JSON.stringify(messages));
+  renderSelfChat();
+}
+function sendSelfMessage(){
+  const input=document.getElementById('selfChatInput');
+  const text=input.value.trim();
+  if(!text)return;
+  const messages=getSelfChat();
+  messages.push({kind:'text',text,time:Date.now()});
+  saveSelfChat(messages);
+  input.value='';
+  input.focus();
+}
+function sendReaction(src,alt){
+  const messages=getSelfChat();
+  messages.push({kind:'image',src,alt,time:Date.now()});
+  saveSelfChat(messages);
+}
+function clearSelfChat(){
+  if(!getSelfChat().length)return;
+  if(confirm('Clear all messages in your Self-Chat on this device?')){
+    localStorage.removeItem('churro-self-chat');
+    renderSelfChat();
+  }
+}
+function initChuRro(){
+  loadProfileFields();
+  document.getElementById('privateProfile').checked=localStorage.getItem('churro-private')==='1';
+  renderSelfChat();
+  const input=document.getElementById('selfChatInput');
+  input.addEventListener('keydown',e=>{
+    if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();sendSelfMessage();}
+  });
+}
+initChuRro();
+</script><script></script></body></html>
