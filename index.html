@@ -81,14 +81,13 @@ footer{background:var(--brown);color:#ffefc6;text-align:center;padding:28px;font
 <div class="top-actions"><button class="pill" onclick="showFavorites()">⭐ Favorites</button><button class="pill" onclick="showPanel('settings')">⚙ Settings</button><button class="pill" onclick="showPanel('profile')">👤 Profile</button><button class="pill" onclick="showPanel('selfchat')">💬 Self-Chat</button></div>
 </header>
 <nav>
-<button id="homeTab" class="active" onclick="showSection('home')">⌂ Home</button>
 <button id="gamesTab" onclick="showSection('games')">🎮 Games</button>
 <button id="unblockedTab" onclick="showSection('unblocked')">◎ Unblocked Sites</button>
 <input id="search" class="search" placeholder="🔎  Search for games..." oninput="render()">
 </nav>
 <main>
 <section id="homeSection" class="hidden">
-<section id="gamesSection" class="hidden"><div class="section-head"><div><h2>🎮 Games</h2><p class="subtitle">Choose a game to play!</p></div></div><div class="grid" id="gamesGrid"></div></section>
+<section id="gamesSection"><div class="section-head"><div><h2>🎮 Games</h2><p class="subtitle">Choose a game to play!</p></div></div><div class="grid" id="gamesGrid"></div></section>
 <section id="unblockedSection" class="hidden"><div class="section-head"><div><h2>🌐 Unblocked Sites</h2><p class="subtitle">More Sites.</p></div></div><div class="grid" id="unblockedGrid"></div></section>
 <section id="favoritesSection" class="hidden"><div class="section-head"><div><h2>⭐ Favorites</h2><p class="subtitle">Your saved games.</p></div></div><div class="grid" id="favoritesGrid"></div><div class="empty" id="emptyFav">No favorites yet! Tap ☆ on a game card to save it.</div></section>
 
