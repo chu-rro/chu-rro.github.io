@@ -149,7 +149,7 @@ const unblocked=[
 ];
 let favorites=JSON.parse(localStorage.getItem("cb-favs")||"[]"),current="home";
 function save(){localStorage.setItem("cb-favs",JSON.stringify(favorites))}
-function makeCard(item){let key=item.title,saved=favorites.includes(key);return `<article class="card" onclick="openGame('${encodeURIComponent(item.link)}')"><button class="fav ${saved?'saved':''}" onclick="event.stopPropagation();toggleFav('${key.replace(/'/g,"\\'")}')">${saved?'★':'☆'}</button><div class="thumb" style="background:${item.color}"><span>${item.emoji}</span></div><div class="card-title">${item.title}</div></article>`}
+function makeCard(item){let key=item.title,saved=favorites.includes(key);return `<article class="card" onclick="openGame('${encodeURIComponent(item.link)}')"><button class="fav ${saved?'saved':''}" onclick="event.stopPropagation();toggleFav('${key.replace(/'/g,"\\'")}')">${saved?'★':'☆'}</button><div class="thumb" style="background:${item.color}"><img src="${item.image}" alt="${item.title}" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0"></div><div class="card-title">${item.title}</div></article>`}
 function openGame(url){url=decodeURIComponent(url);if(url.startsWith("YOUR-")){alert("Add this game's URL in the games list in index.html.");return}window.open(url,"_blank","noopener")}
 function toggleFav(k){favorites=favorites.includes(k)?favorites.filter(x=>x!==k):[...favorites,k];save();render()}
 function showFavorites(){showSection("favorites")}
