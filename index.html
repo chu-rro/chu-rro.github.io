@@ -97,12 +97,12 @@ footer{background:var(--brown);color:#ffefc6;text-align:center;padding:28px;font
 <label for="usernameInput">Username</label><input id="usernameInput" class="field" maxlength="20" placeholder="Choose a nickname">
 <label for="avatarInput">Profile picture URL (required)</label><input id="avatarInput" class="field" placeholder="https://example.com/avatar.png">
 <button class="panel-btn" onclick="saveProfile()">Save profile</button>
-<p id="profileStatus" class="note">Choose a nickname to appear in the community chat.</p>
+<p id="profileStatus" class="note">Choose a nickname </p>
 </section>
 <section id="settingsPanel" class="panel">
 <h2>⚙ Settings</h2>
 <label><input type="checkbox" id="privateProfile"> Keep my profile private in future member listings</label>
-<p class="note">The community chat is a public room: other members can see your nickname and messages. Don't post your real name, school, location, phone number, passwords, or other personal information.</p>
+<p class="note"> Don't post your real name, school, location, phone number, passwords, or other personal information.</p>
 <button class="panel-btn" onclick="saveSettings()">Save settings</button>
 <p id="settingsStatus" class="note"></p>
 </section>
@@ -140,7 +140,16 @@ const games=[
 {title:"BloodMoney",image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEeDfvlm6ztAViYochOoyYqog3QEKzEww2Q8Jr0ev3GA&s=10",link:"https://chu-rro.github.io/churro10.html",color:"linear-gradient(135deg,#8bd34b,#388d34)"},
 {title:"Survival Race",image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKBEVBs--wZoR6ArrtMTjVuonaQdiuCxdiWsG4B4iKHQ&s=10",link:"https://chu-rro.github.io/churro11.html",color:"linear-gradient(135deg,#8bd34b,#388d34)"},
 {title:"Among US",image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSta0yrHeIgJstp4NgNkpdQMreqnCtWkCFOYL8sXehgjA&s=10",link:"https://chu-rro.github.io/churro12.html",color:"linear-gradient(135deg,#8bd34b,#388d34)"},
-{title:"Drift Hunters",image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpnT0D5rnoJTNS3Y4rd5oU1ihYZxI0TVd7Rp74DutITA&s=10",link:"https://chu-rro.github.io/churro13.html",color:"linear-gradient(135deg,#8bd34b,#388d34)"}
+{title:"Drift Hunters",image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpnT0D5rnoJTNS3Y4rd5oU1ihYZxI0TVd7Rp74DutITA&s=10",link:"https://chu-rro.github.io/churro13.html",color:"linear-gradient(135deg,#8bd34b,#388d34)"},
+  {title:"Subway Surfers",image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOx-u5qs40nEoQZPBoyLjfwIhR-bA3hY-l7cRy8xn3YQ&s=10",link:"https://chu-rro.github.io/churro14.html",color:"linear-gradient(135deg,#8bd34b,#388d34)"},
+  {title:"Pizza Tower",image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTe1uJnx86b0pmg9wFaZYVsy4Y8x47QPJublq1oCPDgoA&s=10",link:"https://chu-rro.github.io/churro15.html",color:"linear-gradient(135deg,#8bd34b,#388d34)"},
+  {title:"NSP",image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTiOqinRAjyBAA0zErUsGKkXtlRDDqMYDoD69K45WWRw&s=10",link:"https://chu-rro.github.io/churro16.html",color:"linear-gradient(135deg,#8bd34b,#388d34)"},
+  {title:"Cuphead",image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRS4qzzrvhXlMK6XQ2BuzE7oJul4_n4aHamBvRLSls9Cw&s=10",link:"https://chu-rro.github.io/churro17.html",color:"linear-gradient(135deg,#8bd34b,#388d34)"},
+  {title:"Fluid Simulation",image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLQjU1ZPR3LrA7QNtx-ZZxCK2OyLiNM1HPhARrVLAWig&s=10",link:"https://chu-rro.github.io/churro18.html",color:"linear-gradient(135deg,#8bd34b,#388d34)"},
+  {title:"Basket Random",image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmh4UmZ9P_27W4q5TP71tSuhAWEuOvSS1QTxMLU0g3XQ&s=10",link:"https://chu-rro.github.io/churro19.html",color:"linear-gradient(135deg,#8bd34b,#388d34)"},
+  {title:"Bloxorz",image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe8tWwNpceZjds9wiVZOJPdVWptLmQryiVkQ_w3Zl7VQ&s=10",link:"https://chu-rro.github.io/churro20.html",color:"linear-gradient(135deg,#8bd34b,#388d34)"},
+  {title:"Chess",image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTljsNE1MU-t2clGBRRuBc-hnshIdO5IwhgQJYjz_OHOg&s=10",link:"https://chu-rro.github.io/churro21.html",color:"linear-gradient(135deg,#8bd34b,#388d34)"},
+  {title:"FNAF 1",image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0euiWwoh28h9FUZtoEKSjQm_R7-mi3zfoVuMnULhI9xOt-HQ_PnNVZ7bm&s=10",link:"https://chu-rro.github.io/churro22.html",color:"linear-gradient(135deg,#8bd34b,#388d34)"}
 ];
 const unblocked=[
 {title:"ChurroCord",image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ4_8NCCaAp18ge8ocW51OPCVKNH27GCr1vbYCdjqLAA&s",link:"https://churrocord.lovable.app/",color:"linear-gradient(135deg,#ffcf57,#f28d24)"},
